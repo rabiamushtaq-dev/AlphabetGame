@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Alligator Letter Hunt &amp; Trace</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="top-bar">
+      <div class="title-group">
+        <h1>Alligator Letter Adventure</h1>
+        <p id="instructionText">Stage 1: Tap the numbered items in order (1 to 10)!</p>
+      </div>
+      <div class="controls">
+        <label for="letterSelect">Letter:</label>
+        <select id="letterSelect" aria-label="Select Letter"></select>
+
+        <label class="toggle-label" title="Automatically move to the next letter after celebration">
+          <input type="checkbox" id="autoAdvanceToggle" checked />
+          <span>Auto-Next</span>
+        </label>
+
+        <label class="toggle-label" title="Enable sound effects and voice">
+          <input type="checkbox" id="audioToggle" checked />
+          <span>Audio</span>
+        </label>
+
+        <button id="hintBtn" type="button" class="btn-hint">Hint</button>
+        <button id="resetBtn" type="button" class="btn-reset">Reset</button>
+      </div>
+    </header>
+
+    <main class="canvas-wrapper">
+      <canvas id="gameCanvas"></canvas>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
